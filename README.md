@@ -71,7 +71,7 @@ Watch the complete authentication flow in action:
 
 🎬 **Demo Video:**
 
-https://github.com/AboobakerSiddique/FastAPI-Authentication-System/FastAPI-Authentication-System/screenshots/test.mp4
+https://github.com/AboobakerSiddique/FastAPI-Authentication-System/screenshots/test.mp4
 
 ---
 
